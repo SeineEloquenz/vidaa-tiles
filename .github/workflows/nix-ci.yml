@@ -8,4 +8,7 @@ on:
 jobs:
   nix-ci:
     uses: SeineEloquenz/ci/.github/workflows/nix-ci.yml@main
+    permissions:
+      contents: read
+      packages: write
     secrets: inherit
